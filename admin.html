@@ -76,10 +76,11 @@ canvas{background:rgba(255,255,255,0.1);border-radius:12px;margin-top:15px;}
 <script>
 // Initialisation
 let quotes = JSON.parse(localStorage.getItem("quotes")) || [
-  {text:"Travaille dur, rêve grand.", author:"Zerach"},
+  {text:"Travaille dur, rêve grand.", author:"Mr ZED Ng"},
   {text:"Ne lâche jamais.", author:"Nelson Mandela"},
   {text:"Ta discipline est ta force.", author:"Confucius"},
   {text:"Le succès est une décision.", author:"Tony Robbins"},
+  {text:"Lorsque le pire est devant,c'est que le meilleur vient juste après.", author:"Mr ZED Ng"},
   {text:"Continue jusqu’au sommet.", author:"Les Brown"},
   {text:"Chaque jour compte.", author:"John C. Maxwell"},
   {text:"Crois en toi.", author:"Eleanor Roosevelt"},
@@ -88,7 +89,7 @@ let quotes = JSON.parse(localStorage.getItem("quotes")) || [
   {text:"Fais-le maintenant.", author:"Unknown"}
 ];
 let stats = JSON.parse(localStorage.getItem("stats")) || Array(quotes.length).fill(0);
-let reactions = JSON.parse(localStorage.getItem("reactions")) || quotes.map(()=>({"👍":0,"❤️":0,"😯":0,"🥺":0,"👏":0,"🧠":0,"💔":0}));
+let reactions = JSON.parse(localStorage.getItem("reactions")) || quotes.map(()=>({"👍":0,"❤️":0,"😯":0,"🧠":0,"💔":0}));
 
 localStorage.setItem("quotes",JSON.stringify(quotes));
 localStorage.setItem("stats",JSON.stringify(stats));
